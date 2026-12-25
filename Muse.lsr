@@ -1,0 +1,5 @@
+# Muse 分流规则
+# 维护：BRNXXX
+# 更新：2026-12-25
+DOMAIN-SUFFIX,muse.ai
+DOMAIN,agent.meta.ai
